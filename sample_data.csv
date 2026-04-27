@@ -1,0 +1,7 @@
+name,age,city,purchase_amount
+Alice,24,New York,120.5
+Bob,31,Chicago,89.9
+Cindy,,Boston,45.0
+David,28,,210.0
+Alice,24,New York,120.5
+Eva,35,Seattle,
